@@ -1,0 +1,950 @@
+{
+  "users": [
+    {
+      "id": "student_1",
+      "name": "Ankush",
+      "email": "ankush@iitg.ac.in",
+      "role": "STUDENT",
+      "created_at": "2026-08-27T13:13:38.384Z"
+    },
+    {
+      "id": "student_2",
+      "name": "Priya Sharma",
+      "email": "priya@iitg.ac.in",
+      "role": "STUDENT",
+      "created_at": "2026-08-27T13:13:38.385Z"
+    },
+    {
+      "id": "student_3",
+      "name": "Rahul Verma",
+      "email": "rahul@iitg.ac.in",
+      "role": "STUDENT",
+      "created_at": "2026-08-27T13:13:38.386Z"
+    },
+    {
+      "id": "student_4",
+      "name": "Aditi Das",
+      "email": "aditi@iitg.ac.in",
+      "role": "STUDENT",
+      "created_at": "2026-08-27T13:13:38.386Z"
+    },
+    {
+      "id": "admin_1",
+      "name": "Dr. S. K. Bose",
+      "email": "admin@iitg.ac.in",
+      "role": "ADMIN",
+      "created_at": "2026-08-27T13:13:38.386Z"
+    },
+    {
+      "id": "manager_1",
+      "name": "Coach Rajesh",
+      "email": "manager@iitg.ac.in",
+      "role": "FACILITY_MANAGER",
+      "created_at": "2026-08-27T13:13:38.386Z"
+    },
+    {
+      "id": "test_runner_0",
+      "name": "Runner 0",
+      "email": "runner_0@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.074Z"
+    },
+    {
+      "id": "test_runner_1",
+      "name": "Runner 1",
+      "email": "runner_1@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.074Z"
+    },
+    {
+      "id": "test_runner_2",
+      "name": "Runner 2",
+      "email": "runner_2@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.075Z"
+    },
+    {
+      "id": "test_runner_3",
+      "name": "Runner 3",
+      "email": "runner_3@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.075Z"
+    },
+    {
+      "id": "test_runner_4",
+      "name": "Runner 4",
+      "email": "runner_4@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.075Z"
+    },
+    {
+      "id": "test_runner_5",
+      "name": "Runner 5",
+      "email": "runner_5@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.076Z"
+    },
+    {
+      "id": "test_runner_6",
+      "name": "Runner 6",
+      "email": "runner_6@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.076Z"
+    },
+    {
+      "id": "test_runner_7",
+      "name": "Runner 7",
+      "email": "runner_7@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.077Z"
+    },
+    {
+      "id": "test_runner_8",
+      "name": "Runner 8",
+      "email": "runner_8@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.077Z"
+    },
+    {
+      "id": "test_runner_9",
+      "name": "Runner 9",
+      "email": "runner_9@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.077Z"
+    },
+    {
+      "id": "test_runner_10",
+      "name": "Runner 10",
+      "email": "runner_10@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.078Z"
+    },
+    {
+      "id": "test_runner_11",
+      "name": "Runner 11",
+      "email": "runner_11@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.078Z"
+    },
+    {
+      "id": "test_runner_12",
+      "name": "Runner 12",
+      "email": "runner_12@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.079Z"
+    },
+    {
+      "id": "test_runner_13",
+      "name": "Runner 13",
+      "email": "runner_13@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.079Z"
+    },
+    {
+      "id": "test_runner_14",
+      "name": "Runner 14",
+      "email": "runner_14@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.079Z"
+    },
+    {
+      "id": "test_runner_15",
+      "name": "Runner 15",
+      "email": "runner_15@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.080Z"
+    },
+    {
+      "id": "test_runner_16",
+      "name": "Runner 16",
+      "email": "runner_16@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.080Z"
+    },
+    {
+      "id": "test_runner_17",
+      "name": "Runner 17",
+      "email": "runner_17@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.081Z"
+    },
+    {
+      "id": "test_runner_18",
+      "name": "Runner 18",
+      "email": "runner_18@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.081Z"
+    },
+    {
+      "id": "test_runner_19",
+      "name": "Runner 19",
+      "email": "runner_19@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.082Z"
+    },
+    {
+      "id": "test_runner_20",
+      "name": "Runner 20",
+      "email": "runner_20@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.082Z"
+    },
+    {
+      "id": "test_runner_21",
+      "name": "Runner 21",
+      "email": "runner_21@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.082Z"
+    },
+    {
+      "id": "test_runner_22",
+      "name": "Runner 22",
+      "email": "runner_22@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.083Z"
+    },
+    {
+      "id": "test_runner_23",
+      "name": "Runner 23",
+      "email": "runner_23@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.083Z"
+    },
+    {
+      "id": "test_runner_24",
+      "name": "Runner 24",
+      "email": "runner_24@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.084Z"
+    },
+    {
+      "id": "test_runner_25",
+      "name": "Runner 25",
+      "email": "runner_25@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.084Z"
+    },
+    {
+      "id": "test_runner_26",
+      "name": "Runner 26",
+      "email": "runner_26@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.084Z"
+    },
+    {
+      "id": "test_runner_27",
+      "name": "Runner 27",
+      "email": "runner_27@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.085Z"
+    },
+    {
+      "id": "test_runner_28",
+      "name": "Runner 28",
+      "email": "runner_28@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.086Z"
+    },
+    {
+      "id": "test_runner_29",
+      "name": "Runner 29",
+      "email": "runner_29@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.086Z"
+    },
+    {
+      "id": "test_runner_30",
+      "name": "Runner 30",
+      "email": "runner_30@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.087Z"
+    },
+    {
+      "id": "test_runner_31",
+      "name": "Runner 31",
+      "email": "runner_31@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.087Z"
+    },
+    {
+      "id": "test_runner_32",
+      "name": "Runner 32",
+      "email": "runner_32@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.087Z"
+    },
+    {
+      "id": "test_runner_33",
+      "name": "Runner 33",
+      "email": "runner_33@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.088Z"
+    },
+    {
+      "id": "test_runner_34",
+      "name": "Runner 34",
+      "email": "runner_34@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.088Z"
+    },
+    {
+      "id": "test_runner_35",
+      "name": "Runner 35",
+      "email": "runner_35@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.089Z"
+    },
+    {
+      "id": "test_runner_36",
+      "name": "Runner 36",
+      "email": "runner_36@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.089Z"
+    },
+    {
+      "id": "test_runner_37",
+      "name": "Runner 37",
+      "email": "runner_37@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.089Z"
+    },
+    {
+      "id": "test_runner_38",
+      "name": "Runner 38",
+      "email": "runner_38@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.090Z"
+    },
+    {
+      "id": "test_runner_39",
+      "name": "Runner 39",
+      "email": "runner_39@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.090Z"
+    },
+    {
+      "id": "test_runner_40",
+      "name": "Runner 40",
+      "email": "runner_40@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.091Z"
+    },
+    {
+      "id": "test_runner_41",
+      "name": "Runner 41",
+      "email": "runner_41@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.091Z"
+    },
+    {
+      "id": "test_runner_42",
+      "name": "Runner 42",
+      "email": "runner_42@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.092Z"
+    },
+    {
+      "id": "test_runner_43",
+      "name": "Runner 43",
+      "email": "runner_43@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.092Z"
+    },
+    {
+      "id": "test_runner_44",
+      "name": "Runner 44",
+      "email": "runner_44@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.093Z"
+    },
+    {
+      "id": "test_runner_45",
+      "name": "Runner 45",
+      "email": "runner_45@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.093Z"
+    },
+    {
+      "id": "test_runner_46",
+      "name": "Runner 46",
+      "email": "runner_46@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.094Z"
+    },
+    {
+      "id": "test_runner_47",
+      "name": "Runner 47",
+      "email": "runner_47@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.094Z"
+    },
+    {
+      "id": "test_runner_48",
+      "name": "Runner 48",
+      "email": "runner_48@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.095Z"
+    },
+    {
+      "id": "test_runner_49",
+      "name": "Runner 49",
+      "email": "runner_49@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.095Z"
+    },
+    {
+      "id": "test_runner_50",
+      "name": "Runner 50",
+      "email": "runner_50@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.095Z"
+    },
+    {
+      "id": "test_runner_51",
+      "name": "Runner 51",
+      "email": "runner_51@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.096Z"
+    },
+    {
+      "id": "test_runner_52",
+      "name": "Runner 52",
+      "email": "runner_52@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.096Z"
+    },
+    {
+      "id": "test_runner_53",
+      "name": "Runner 53",
+      "email": "runner_53@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.097Z"
+    },
+    {
+      "id": "test_runner_54",
+      "name": "Runner 54",
+      "email": "runner_54@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.097Z"
+    },
+    {
+      "id": "test_runner_55",
+      "name": "Runner 55",
+      "email": "runner_55@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.097Z"
+    },
+    {
+      "id": "test_runner_56",
+      "name": "Runner 56",
+      "email": "runner_56@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.098Z"
+    },
+    {
+      "id": "test_runner_57",
+      "name": "Runner 57",
+      "email": "runner_57@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.098Z"
+    },
+    {
+      "id": "test_runner_58",
+      "name": "Runner 58",
+      "email": "runner_58@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.099Z"
+    },
+    {
+      "id": "test_runner_59",
+      "name": "Runner 59",
+      "email": "runner_59@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.099Z"
+    },
+    {
+      "id": "test_runner_60",
+      "name": "Runner 60",
+      "email": "runner_60@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.099Z"
+    },
+    {
+      "id": "test_runner_61",
+      "name": "Runner 61",
+      "email": "runner_61@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.100Z"
+    },
+    {
+      "id": "test_runner_62",
+      "name": "Runner 62",
+      "email": "runner_62@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.100Z"
+    },
+    {
+      "id": "test_runner_63",
+      "name": "Runner 63",
+      "email": "runner_63@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.101Z"
+    },
+    {
+      "id": "test_runner_64",
+      "name": "Runner 64",
+      "email": "runner_64@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.101Z"
+    },
+    {
+      "id": "test_runner_65",
+      "name": "Runner 65",
+      "email": "runner_65@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.101Z"
+    },
+    {
+      "id": "test_runner_66",
+      "name": "Runner 66",
+      "email": "runner_66@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.102Z"
+    },
+    {
+      "id": "test_runner_67",
+      "name": "Runner 67",
+      "email": "runner_67@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.102Z"
+    },
+    {
+      "id": "test_runner_68",
+      "name": "Runner 68",
+      "email": "runner_68@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.103Z"
+    },
+    {
+      "id": "test_runner_69",
+      "name": "Runner 69",
+      "email": "runner_69@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.103Z"
+    },
+    {
+      "id": "test_runner_70",
+      "name": "Runner 70",
+      "email": "runner_70@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.104Z"
+    },
+    {
+      "id": "test_runner_71",
+      "name": "Runner 71",
+      "email": "runner_71@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.104Z"
+    },
+    {
+      "id": "test_runner_72",
+      "name": "Runner 72",
+      "email": "runner_72@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.105Z"
+    },
+    {
+      "id": "test_runner_73",
+      "name": "Runner 73",
+      "email": "runner_73@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.105Z"
+    },
+    {
+      "id": "test_runner_74",
+      "name": "Runner 74",
+      "email": "runner_74@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.106Z"
+    },
+    {
+      "id": "test_runner_75",
+      "name": "Runner 75",
+      "email": "runner_75@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.106Z"
+    },
+    {
+      "id": "test_runner_76",
+      "name": "Runner 76",
+      "email": "runner_76@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.107Z"
+    },
+    {
+      "id": "test_runner_77",
+      "name": "Runner 77",
+      "email": "runner_77@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.107Z"
+    },
+    {
+      "id": "test_runner_78",
+      "name": "Runner 78",
+      "email": "runner_78@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.107Z"
+    },
+    {
+      "id": "test_runner_79",
+      "name": "Runner 79",
+      "email": "runner_79@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.108Z"
+    },
+    {
+      "id": "test_runner_80",
+      "name": "Runner 80",
+      "email": "runner_80@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.108Z"
+    },
+    {
+      "id": "test_runner_81",
+      "name": "Runner 81",
+      "email": "runner_81@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.108Z"
+    },
+    {
+      "id": "test_runner_82",
+      "name": "Runner 82",
+      "email": "runner_82@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.109Z"
+    },
+    {
+      "id": "test_runner_83",
+      "name": "Runner 83",
+      "email": "runner_83@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.109Z"
+    },
+    {
+      "id": "test_runner_84",
+      "name": "Runner 84",
+      "email": "runner_84@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.109Z"
+    },
+    {
+      "id": "test_runner_85",
+      "name": "Runner 85",
+      "email": "runner_85@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.110Z"
+    },
+    {
+      "id": "test_runner_86",
+      "name": "Runner 86",
+      "email": "runner_86@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.110Z"
+    },
+    {
+      "id": "test_runner_87",
+      "name": "Runner 87",
+      "email": "runner_87@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.111Z"
+    },
+    {
+      "id": "test_runner_88",
+      "name": "Runner 88",
+      "email": "runner_88@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.111Z"
+    },
+    {
+      "id": "test_runner_89",
+      "name": "Runner 89",
+      "email": "runner_89@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.111Z"
+    },
+    {
+      "id": "test_runner_90",
+      "name": "Runner 90",
+      "email": "runner_90@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.112Z"
+    },
+    {
+      "id": "test_runner_91",
+      "name": "Runner 91",
+      "email": "runner_91@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.112Z"
+    },
+    {
+      "id": "test_runner_92",
+      "name": "Runner 92",
+      "email": "runner_92@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.113Z"
+    },
+    {
+      "id": "test_runner_93",
+      "name": "Runner 93",
+      "email": "runner_93@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.113Z"
+    },
+    {
+      "id": "test_runner_94",
+      "name": "Runner 94",
+      "email": "runner_94@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.114Z"
+    },
+    {
+      "id": "test_runner_95",
+      "name": "Runner 95",
+      "email": "runner_95@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.114Z"
+    },
+    {
+      "id": "test_runner_96",
+      "name": "Runner 96",
+      "email": "runner_96@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.114Z"
+    },
+    {
+      "id": "test_runner_97",
+      "name": "Runner 97",
+      "email": "runner_97@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.115Z"
+    },
+    {
+      "id": "test_runner_98",
+      "name": "Runner 98",
+      "email": "runner_98@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.115Z"
+    },
+    {
+      "id": "test_runner_99",
+      "name": "Runner 99",
+      "email": "runner_99@iitg.ac.in",
+      "created_at": "2026-08-27T13:19:47.116Z"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "tennis_court_1",
+      "name": "Tennis Court 1",
+      "sport": "Tennis",
+      "location": "Sports Complex",
+      "capacity": 4,
+      "status": "OPEN",
+      "rules": "1. Clean non-marking sports shoes only.\n2. Limit play to 1 hour if others are waiting.\n3. Bring your own racket and balls.\n4. Maximum 4 players on court.",
+      "description": "Outdoor synthetic hardcourt with floodlights for evening play.",
+      "image_url": "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.638Z"
+    },
+    {
+      "id": "tennis_court_2",
+      "name": "Tennis Court 2",
+      "sport": "Tennis",
+      "location": "Sports Complex",
+      "capacity": 4,
+      "status": "OPEN",
+      "rules": "1. Clean non-marking sports shoes only.\n2. Limit play to 1 hour if others are waiting.\n3. Bring your own racket and balls.\n4. Maximum 4 players on court.",
+      "description": "Outdoor synthetic hardcourt with high quality floodlighting system.",
+      "image_url": "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.639Z"
+    },
+    {
+      "id": "badminton_court_1",
+      "name": "Badminton Court 1",
+      "sport": "Badminton",
+      "location": "Sports Complex Indoor Hall",
+      "capacity": 4,
+      "status": "OPEN",
+      "rules": "1. Non-marking indoor badminton shoes are mandatory.\n2. Court booking is for singles or doubles only.\n3. Respect the slot timings.",
+      "description": "Indoor wooden flooring court with professional lighting.",
+      "image_url": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.639Z"
+    },
+    {
+      "id": "badminton_court_2",
+      "name": "Badminton Court 2",
+      "sport": "Badminton",
+      "location": "Sports Complex Indoor Hall",
+      "capacity": 4,
+      "status": "OPEN",
+      "rules": "1. Non-marking indoor badminton shoes are mandatory.\n2. Court booking is for singles or doubles only.\n3. Respect the slot timings.",
+      "description": "Premium synthetic rubber court with excellent grip.",
+      "image_url": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.640Z"
+    },
+    {
+      "id": "football_ground",
+      "name": "Football Ground",
+      "sport": "Football",
+      "location": "Main Athletics Stadium",
+      "capacity": 22,
+      "status": "OPEN",
+      "rules": "1. Studded shoes allowed.\n2. Do not litter around the ground.\n3. Team matches require advance approval during peak hours.",
+      "description": "Full-size natural grass football ground with athletic running track.",
+      "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.640Z"
+    },
+    {
+      "id": "cricket_ground",
+      "name": "Cricket Ground",
+      "sport": "Cricket",
+      "location": "Subansiri Ground",
+      "capacity": 22,
+      "status": "OPEN",
+      "rules": "1. Proper sports kit recommended.\n2. Practice nets must be booked separately.\n3. Respect campus timing guidelines.",
+      "description": "Natural turf cricket pitch with spacious boundary lengths.",
+      "image_url": "https://images.unsplash.com/photo-1531415080290-bc98545ab2ef?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.640Z"
+    },
+    {
+      "id": "gymnasium",
+      "name": "Central Gymnasium",
+      "sport": "Gym",
+      "location": "New Student Activity Center",
+      "capacity": 30,
+      "status": "OPEN",
+      "rules": "1. Keep weights back on the rack after use.\n2. Clean towel mandatory.\n3. Spotters recommended for heavy lifts.",
+      "description": "Fully air-conditioned gym with modern cardio and weight training equipment.",
+      "image_url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop",
+      "created_at": "2026-08-27T13:22:46.641Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "PB-94671",
+      "user_id": "student_1",
+      "facility_id": "tennis_court_2",
+      "booking_date": "2026-09-01",
+      "slot_time": "19:00-20:00",
+      "status": "CANCELLED",
+      "idempotency_key": "promo-key-booking",
+      "created_at": "2026-08-27T13:22:47.653Z",
+      "cancelled_at": "2026-08-27T13:22:47.674Z"
+    },
+    {
+      "id": "PB-24337",
+      "user_id": "student_2",
+      "facility_id": "tennis_court_2",
+      "booking_date": "2026-09-01",
+      "slot_time": "19:00-20:00",
+      "status": "CONFIRMED",
+      "idempotency_key": "waitlist-promo-student_2-tennis_court_2-2026-09-01-19:00-20:00",
+      "created_at": "2026-08-27T13:22:47.675Z",
+      "cancelled_at": null
+    }
+  ],
+  "waitlist_entries": [
+    {
+      "id": 1,
+      "user_id": "student_2",
+      "facility_id": "tennis_court_2",
+      "booking_date": "2026-09-01",
+      "slot_time": "19:00-20:00",
+      "position": 1,
+      "status": "PROMOTED",
+      "created_at": "2026-08-27T13:22:47.663Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": "student_1",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 1 on 2026-08-27 at 18:00-19:00 has been secured.",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:46.653Z"
+    },
+    {
+      "id": 2,
+      "user_id": "student_2",
+      "title": "Waitlist Registered",
+      "message": "You have joined the waitlist for Tennis Court 1 at 18:00-19:00. Position: #1.",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:46.653Z"
+    },
+    {
+      "id": 3,
+      "user_id": "student_1",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is confirmed. Booking ID: PB-57449",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:46.768Z"
+    },
+    {
+      "id": 4,
+      "user_id": "student_1",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is confirmed. Booking ID: PB-86578",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:46.789Z"
+    },
+    {
+      "id": 5,
+      "user_id": "student_1",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is confirmed. Booking ID: PB-74868",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:46.813Z"
+    },
+    {
+      "id": 6,
+      "user_id": "test_runner_0",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is confirmed. Booking ID: PB-32285",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:47.182Z"
+    },
+    {
+      "id": 7,
+      "user_id": "student_1",
+      "title": "Booking Confirmed",
+      "message": "Your reservation for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is confirmed. Booking ID: PB-94671",
+      "type": "BOOKING_CONFIRMED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:47.654Z"
+    },
+    {
+      "id": 8,
+      "user_id": "student_1",
+      "title": "Booking Cancelled",
+      "message": "Your booking for Tennis Court 2 (19:00-20:00) has been cancelled.",
+      "type": "BOOKING_CANCELLED",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:47.675Z"
+    },
+    {
+      "id": 9,
+      "user_id": "student_2",
+      "title": "Waitlist Promotion Confirmed",
+      "message": "You've been promoted from the waitlist! Slot for Tennis Court 2 on 2026-09-01 at 19:00-20:00 is now booked. Booking ID: PB-24337",
+      "type": "WAITLIST_PROMOTION",
+      "is_read": false,
+      "created_at": "2026-08-27T13:22:47.677Z"
+    }
+  ],
+  "facility_closures": [],
+  "audit_logs": [
+    {
+      "id": 1,
+      "timestamp": "2026-08-27T13:22:46.651Z",
+      "actor": "student_1",
+      "action": "Create Booking",
+      "entity": "PB-28491",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-08-27T13:22:46.651Z",
+      "actor": "student_2",
+      "action": "Create Booking",
+      "entity": "tennis_court_1 (18:00-19:00)",
+      "result": "REJECTED - SLOT TAKEN"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-08-27T13:22:46.651Z",
+      "actor": "student_2",
+      "action": "Join Waitlist",
+      "entity": "tennis_court_1 (18:00-19:00)",
+      "result": "WAITLIST POSITION #1"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-08-27T13:22:46.652Z",
+      "actor": "student_4",
+      "action": "Join Waitlist",
+      "entity": "tennis_court_1 (18:00-19:00)",
+      "result": "WAITLIST POSITION #2"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-08-27T13:22:46.767Z",
+      "actor": "student_1",
+      "action": "Create Booking",
+      "entity": "PB-57449",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-08-27T13:22:46.789Z",
+      "actor": "student_1",
+      "action": "Create Booking",
+      "entity": "PB-86578",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-08-27T13:22:46.813Z",
+      "actor": "student_1",
+      "action": "Create Booking",
+      "entity": "PB-74868",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-08-27T13:22:47.181Z",
+      "actor": "test_runner_0",
+      "action": "Create Booking",
+      "entity": "PB-32285",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-08-27T13:22:47.653Z",
+      "actor": "student_1",
+      "action": "Create Booking",
+      "entity": "PB-94671",
+      "result": "CONFIRMED"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-08-27T13:22:47.664Z",
+      "actor": "student_2",
+      "action": "Join Waitlist",
+      "entity": "tennis_court_2 (19:00-20:00)",
+      "result": "WAITLIST POSITION #1"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-08-27T13:22:47.674Z",
+      "actor": "student_1",
+      "action": "Cancel Booking",
+      "entity": "PB-94671",
+      "result": "SUCCESS"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-08-27T13:22:47.676Z",
+      "actor": "SYSTEM",
+      "action": "Promote Waitlist",
+      "entity": "PB-24337",
+      "result": "PROMOTED USER student_2 FROM WAITLIST"
+    }
+  ]
+}
